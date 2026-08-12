@@ -1,5 +1,6 @@
 import React from 'react';
 import './Index.css';
+import cool from './assets/cool.jpeg';
 function Index(){
 return(   <> 
  <div className="header">
@@ -17,9 +18,13 @@ return(   <>
 
 I'm Adetimehin Daniel, a frontend developer who turns creative ideas into elegant website designs, fluid user interfaces, and engaging web products.
 <br/>
-<button className='projects' >Explore Projects  </button> 
-<button className='cv'> Download CV</button> 
-</>
+<button className='projects' >Explore Projects <i class="fa-solid fa-right-long fa-3xs"></i>  </button> 
+<button className='cv'> Download CV <i className="fa-solid fa-download" aria-hidden="true"></i> </button> <br/>
+ <img src={cool} alt="cool" className="cool"/>
+
+
+
+</> 
 );
 };
 export default Index;

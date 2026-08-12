@@ -1,15 +1,15 @@
+
 body {
  background-color:antiquewhite
 
 }
 
 
-
 .header{
 
-    background-color: #333; 
+    background-color: hsl(0, 21%, 91%); 
     color: #fff; 
-    padding: 10px; 
+    padding: 5px; 
     text-align: right; 
     position: fixed; 
     top: 10px;
@@ -70,4 +70,20 @@ color: black;
 padding: 10px;
 border-radius: 20px;
 box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.cool {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 16px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.glass-glow-img:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.35);
 }
