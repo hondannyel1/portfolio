@@ -29,7 +29,7 @@ I'm Adetimehin Daniel, a frontend developer who turns creative ideas into elegan
   </p>
    </div>
  <div className=" marquee-container"> 
-<span>  FRONT-END DEVELOPER   <i class="fa-solid fa-diamond"></i>  HTML  <i class="fa-solid fa-diamond"></i>  CSS  <i class="fa-solid fa-diamond"></i>  JAVASCRIPT  <i class="fa-solid fa-diamond"></i>   REACT   <i class="fa-solid fa-diamond"></i>  JAVASCRIPT  <i class="fa-solid fa-diamond"></i> FRONT-END DEVELOPER   <i class="fa-solid fa-diamond"></i>  HTML  <i class="fa-solid fa-diamond"></i>  CSS  <i class="fa-solid fa-diamond"></i>  JAVASCRIPT  <i class="fa-solid fa-diamond"></i>   REACT   <i class="fa-solid fa-diamond"></i>  JAVASCRIPT  <i class="fa-solid fa-diamond"></i>   </span>
+<span>  FRONT-END DEVELOPER   <i class="fa-solid fa-diamond"></i>  UI/UX <i class="fa-solid fa-diamond"></i>  CSS  <i class="fa-solid fa-diamond"></i>  JAVASCRIPT  <i class="fa-solid fa-diamond"></i>   REACT   <i class="fa-solid fa-diamond"></i>  JAVASCRIPT  <i class="fa-solid fa-diamond"></i> FRONT-END DEVELOPER   <i class="fa-solid fa-diamond"></i>  HTML  <i class="fa-solid fa-diamond"></i>  CSS  <i class="fa-solid fa-diamond"></i>  JAVASCRIPT  <i class="fa-solid fa-diamond"></i>   REACT   <i class="fa-solid fa-diamond"></i>  JAVASCRIPT  <i class="fa-solid fa-diamond"></i>   </span>
   </div>
 </> 
 );

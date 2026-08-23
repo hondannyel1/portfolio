@@ -1,0 +1,21 @@
+.title{
+color: #de5151;
+  text-decoration: solid underline;
+font-size: 20px;
+font-family: 'Arial', sans-serif;
+
+}
+.note{
+        color: #898888;
+        font-size: 15px;
+        margin: 20px 0;
+    }
+    .current{
+background-color:#d4cbcb;
+border-radius: 10px;
+color:#de5151;
+font-size: 12px;
+display: inline-block;
+padding: 5px;
+margin-left: 5px;
+    }
