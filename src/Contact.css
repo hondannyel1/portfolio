@@ -1,18 +1,169 @@
-.title{
+.contact-section {
+  --ink: #1d2935;
+  --muted: #66737d;
+  --accent: #d65a45;
+  --paper: #fffaf2;
+  max-width: 1050px;
+  margin: 5rem auto 3rem;
+  padding: clamp(2rem, 5vw, 4.5rem);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid #eadfce;
 
-    padding-top: 50px;
-   
+  border-radius: 28px;
+  box-shadow: 12px 16px 0 #eadfce;
+  font-family: Georgia, 'Times New Roman', serif;
 }
-.whatsapp{
-  border-radius: 15px;
-    padding-top: 10px;
+
+.contact-heading {
+  max-width: 720px;
+}
+
+.contact-kicker {
+  margin: 0 0 0.7rem;
+  color: var(--accent);
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-bottom: 0.5rem;
+  color: var(--ink);
+  font-size: clamp(2.8rem, 7vw, 5.6rem);
+  font-weight: 700;
+  line-height: 0.95;
+}
+
+.contact-heading h2 {
+  max-width: 650px;
+  margin: 1.5rem 0 1rem;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  line-height: 1.15;
+}
+
+.contact-intro {
+  max-width: 650px;
+  margin: 0;
+  color: var(--muted);
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.whatsapp-link {
+  display: inline-block;
+  margin-top: 1.6rem;
+ 
+}
+.fa-whatsapp{
+  color: #fffaf2;
+}
+
+.whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1.25rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fffaf2;
+  cursor: pointer;
+  font: 700 0.9rem 'Trebuchet MS', sans-serif;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.whatsapp:hover,
+.whatsapp:focus-visible {
+  background: #b94432;
+  box-shadow: 0 7px 0 #873526;
+  transform: translateY(-3px);
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 3.5rem;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+  min-width: 0;
+  padding: 1.2rem 1.25rem;
+  border: 1px solid #eadfce;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.55);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.contact-info:hover {
+  border-color: var(--accent);
+  box-shadow: 5px 5px 0 #eadfce;
+  transform: translateY(-3px);
+}
+
+.email,
+.github,
+.linkedin,
+.location {
+  color: var(--muted);
+  font: 700 0.72rem 'Trebuchet MS', sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.email-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.email-row i {
+  flex: 0 0 1.4rem;
+  color: var(--accent);
+  font-size: 1.25rem;
   text-align: center;
-  margin-top: 10px;
-
-  background-color: #cf6a6a;
-  color: white;
 }
-.fa-brands{
- color: rgb(0, 255, 123);
-  
+
+.gmail,
+.github-link,
+.linkedin-link,
+.email-row a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.gmail:hover,
+.github-link:hover,
+.linkedin-link:hover,
+.email-row a:hover,
+.gmail:focus-visible,
+.github-link:focus-visible,
+.linkedin-link:focus-visible {
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .contact-section {
+    margin: 3rem 0 2rem;
+    border-radius: 20px;
+    box-shadow: 7px 9px 0 #eadfce;
+  }
+
+  .contact-links {
+    grid-template-columns: 1fr;
+    margin-top: 2.5rem;
+  }
 }
