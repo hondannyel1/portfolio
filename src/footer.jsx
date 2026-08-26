@@ -3,7 +3,7 @@ function Footer() {
     return (
         <footer className="site-footer">
             <p> &copy; {new Date().getFullYear()} Adetimehin Daniel. All rights reserved.</p>
-            <a> Built with React</a>
+            <a> Designed & Built with React</a>
      </footer>
 )
 }
