@@ -1,16 +1,22 @@
-# React + Vite
+# Adetimehin Daniel Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React portfolio site built with Vite. The Node server serves the production build and proxies Gemini requests through `/api/gemini`.
 
-Currently, two official plugins are available:
+## Local development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+Create a `.env` file from `.env.example` when using the Gemini chat feature.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Production
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+npm run build
+npm start
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The server listens on `PORT` when provided, or port `5178` by default. Set `VITE_APP_URL` to the deployed site URL for CORS and provide `GEMINI_API_KEY` for the chat API.

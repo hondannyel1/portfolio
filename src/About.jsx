@@ -19,7 +19,7 @@ I’m especially interested in front-end development, UI/UX design, and building
  <p className='sub-info'>   <i class="fa-solid fa-circle-check"></i>  Writing clean, well-structured, and easily maintainable code. <br/>
     <i class="fa-solid fa-circle-check"></i>  Building smooth, cross-browser web interfaces and dynamic user experiences.<br/>
     <i class="fa-solid fa-circle-check"></i>  Bringing strong communication, feedback, and teamwork to every project.<br/>
-   <i class="fa-solid fa-circle-check"></i>  Continuously upskilling and integrating.<br/>
+   <i class="fa-solid fa-circle-check"></i>  Continuous upskilling and integrating.<br/>
   </p>  
   </div>     
 

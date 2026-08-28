@@ -1,6 +1,8 @@
 import express from 'express'
 import cors from 'cors'
 import dotenv from 'dotenv'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 
 dotenv.config()
 
@@ -8,6 +10,7 @@ const app = express()
 const port = process.env.PORT || 5178
 const clientUrl = process.env.VITE_APP_URL || 'http://localhost:5173'
 const apiKey = process.env.GEMINI_API_KEY
+const currentDirectory = path.dirname(fileURLToPath(import.meta.url))
 
 if (!apiKey) {
   console.warn('Warning: GEMINI_API_KEY is not set. Create a .env file with your Gemini API key.')
@@ -15,6 +18,7 @@ if (!apiKey) {
 
 app.use(cors({ origin: clientUrl }))
 app.use(express.json())
+app.use(express.static(path.join(currentDirectory, 'dist')))
 
 app.post('/api/gemini', async (req, res) => {
   const { prompt } = req.body || {}
@@ -54,6 +58,13 @@ app.post('/api/gemini', async (req, res) => {
     console.error('Gemini request failed:', error)
     return res.status(500).json({ error: 'Request failed', details: error?.message || error })
   }
+})
+
+app.get(/.*/, (req, res, next) => {
+  if (req.path.startsWith('/api/')) {
+    return next()
+  }
+  return res.sendFile(path.join(currentDirectory, 'dist', 'index.html'))
 })
 
 app.listen(port, () => {
