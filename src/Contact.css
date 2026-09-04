@@ -155,7 +155,7 @@
   color: var(--accent);
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .contact-section {
     margin: 3rem 0 2rem;
     border-radius: 20px;
