@@ -178,6 +178,7 @@ color: black;
 padding: 10px;
 border-radius: 20px;
 box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+text-decoration: none;
 }
 .projects:hover{
   background: #b94432;
@@ -201,26 +202,16 @@ box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 .img {
   width: 100%; 
-  max-width: 300px;
+  max-width: 400px;
   border-radius: 16px;
   padding: 8px;
   background: rgba(255, 255, 255, 0.1);
 transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
-.imagecover {
- width: 100%;
-  max-width: 300px;
-  border-radius: 16px;
-  padding: 8px;
-  background: rgba(255, 255, 255, 0.1);
-   margin-bottom: 10px; margin-top: 50px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 8px 32px 0px rgba(31, 38, 135, 0.2);
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
 
 
-}
+
 .site-footer {
   background: rgba(255, 255, 255, 0.8);
   text-align: center;
@@ -230,10 +221,7 @@ transition: transform 0.4s ease, box-shadow 0.4s ease;
   margin-left: none;
   margin-top: 50px;
 }
-.details{
-color: #898888;
-margin-top:5px;
-}
+
 .marquee-container{
 overflow: hidden;
   width: 100%;
